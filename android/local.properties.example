@@ -1,0 +1,5 @@
+sdk.dir=C:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+SUPABASE_URL=
+SUPABASE_ANON_KEY=
+MAPS_API_KEY=
+DEMO_MODE=true
